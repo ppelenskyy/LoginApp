@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#BAB9B9</color>
+    <color name="btn_forgot_password">#18293C</color>
+    <color name="main_color">#18293C</color>
+    <color name="btn_login">#4788D7</color>
+    <color name="edit_text">#18293C</color>
+</resources>

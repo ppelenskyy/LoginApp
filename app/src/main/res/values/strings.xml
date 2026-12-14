@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name" translatable="false">LoginApp</string>
+    <string name="txt_login">Log in</string>
+    <string name="e_txt_email">Input your email</string>
+    <string name="e_txt_password">Input your password</string>
+    <string name="btn_forgot_password">Forgot password</string>
+    <string name="btn_register">Sign up</string>
+    <string name="btn_login">Sign in</string>
+    <string name="snack_empty_data">Empty data in one or all fields</string>
+    <string name="snack_password_incorrect">Password is incorrect</string>
+    <string name="snack_email_incorrect">Email is incorrect</string>
+    <string name="snack_login_ok">Login ok</string>
+    <string name="snack_register_ok">Register done</string>
+    <string name="txt_welcome">Welcome</string>
+    <string-array name="spinner_gender">
+        <item>All</item>
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+    <string name="btn_add_user">Add user</string>
+    <string name="btn_get_user">Get user</string>
+    <string name="txt_login_ok">Log in ok</string>
+    <string name="txt_email" translatable="false">Email</string>
+    <string name="txt_password">Password</string>
+</resources>
